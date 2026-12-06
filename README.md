@@ -1,1 +1,1 @@
-# ai-face-detection-spectral-knn
+# ai-face-detection-fft-knn
